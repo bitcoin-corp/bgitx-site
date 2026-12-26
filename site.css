@@ -262,3 +262,6 @@ footer{padding:36px var(--pad) calc(40px + env(safe-area-inset-bottom));border-t
   .flm,.flm *,.dock{animation:none!important;transition:none!important}
   .flm .rail li{color:var(--xs-ink)}.flm .rail li::after{width:100%}
 }
+
+/* Connect bWalletX: on a phone the hero below already has the other button */
+@media(max-width:560px){.xs-links .xs-gold{display:none}}
