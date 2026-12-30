@@ -17,7 +17,7 @@
 .xs-top>video,.xs-top>.xs-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;z-index:-2;display:block;max-width:none}
 .xs-top::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.78) 0,rgba(0,0,0,0) 30%),linear-gradient(0deg,#000 0,rgba(0,0,0,.82) 26%,rgba(0,0,0,.2) 70%,rgba(0,0,0,0) 100%),linear-gradient(90deg,rgba(0,0,0,.72) 0,rgba(0,0,0,0) 66%)}
 .xs-nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px;position:relative;z-index:3}
-.xs-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--xs-ink);font:700 22px/1 var(--xs-hf);letter-spacing:-.02em;white-space:nowrap}
+.xs-brand{display:flex;align-items:center;gap:3px;text-decoration:none;color:var(--xs-ink);font:700 22px/1 var(--xs-hf);letter-spacing:-.02em;white-space:nowrap}
 .xs-brand svg{width:20px;height:27px;flex:none;display:block}
 .xs-brand i,.xs-h1 i,.xs-cat h2 i{font-style:normal;color:var(--xs-acc)}
 .xs-brand i{color:#F5B800}

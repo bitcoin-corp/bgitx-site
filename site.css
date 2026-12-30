@@ -118,8 +118,8 @@ ul,ol{padding:0;list-style:none}
 
 footer{padding:36px var(--pad) calc(40px + env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--dim);font-size:14px}
 .foot{max-width:1500px;margin:0 auto;display:flex;flex-wrap:wrap;gap:18px 32px;justify-content:space-between;align-items:center}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font:700 24px/1 'Space Grotesk',sans-serif;letter-spacing:-.02em}
-.brand svg{width:18px;height:24px;color:#F5B800}
+.brand{display:flex;align-items:center;gap:3px;text-decoration:none;color:#fff;font:700 24px/1 'Space Grotesk',sans-serif;letter-spacing:-.02em}
+.brand svg{width:18px;height:24px;color:inherit}
 .brand i{font-style:normal;color:var(--acc)}
 .foot nav{display:flex;flex-wrap:wrap;gap:8px 26px}
 .foot nav a{color:var(--muted);text-decoration:none;padding:6px 0}
